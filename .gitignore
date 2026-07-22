@@ -1,0 +1,11 @@
+# PyInstaller build artifacts — the repo ships source only
+build/
+dist/
+*.spec
+*.exe
+
+# General
+__pycache__/
+.venv/
+venv/
+.env
